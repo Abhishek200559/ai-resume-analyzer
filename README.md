@@ -23,3 +23,5 @@ It takes resume text as input and returns structured insights like skills, stren
 - JavaScript
 - REST API
 - Postman
+
+https://console.groq.com/
